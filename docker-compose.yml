@@ -1,0 +1,8 @@
+services:
+  backend:
+    build: ./backend
+    ports: ["4400:4400"]
+  frontend:
+    build: ./frontend
+    ports: ["8080:80"]
+    depends_on: [backend]
